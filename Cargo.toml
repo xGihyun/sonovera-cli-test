@@ -1,0 +1,17 @@
+[package]
+name = "sonification_test"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+chrono = "0.4.43"
+clap = { version = "4.5.54", features = ["derive"] }
+hex = "0.4.3"
+hound = "3.5.1"
+image = "0.23.14"
+img_hash = "3.2.0"
+rand = "0.9.2"
+rustfft = "6.4.1"
+serde = "1.0.228"
+serde_json = "1.0.149"
+sha2 = "0.10.9"
